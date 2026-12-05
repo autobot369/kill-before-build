@@ -1,0 +1,43 @@
+{
+ "source": "hn",
+ "query": "late fee invoice",
+ "communities": [],
+ "kind": "symptom",
+ "fetched_at": "2026-11-12T00:00:00+00:00",
+ "status": "ok",
+ "error": null,
+ "max_cost_usd": 0,
+ "records": [
+  {
+   "id": "hn:1",
+   "source": "hn",
+   "author": "user_a",
+   "published_at": "2026-11-10",
+   "url": "https://example.com/post/1",
+   "title": "",
+   "text": "I add up late fees on overdue invoices by hand every month",
+   "extra": {}
+  },
+  {
+   "id": "hn:2",
+   "source": "hn",
+   "author": "user_b",
+   "published_at": "2026-11-10",
+   "url": "https://example.com/post/2",
+   "title": "",
+   "text": "Working out late fees on overdue invoices takes me an hour",
+   "extra": {}
+  },
+  {
+   "id": "hn:3",
+   "source": "hn",
+   "author": "user_c",
+   "published_at": "2026-11-10",
+   "url": "https://example.com/post/3",
+   "title": "",
+   "text": "I never know how to compute interest on a late invoice",
+   "extra": {}
+  }
+ ],
+ "raw": []
+}

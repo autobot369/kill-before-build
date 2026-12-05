@@ -1,0 +1,5 @@
+.env
+/research/
+/examples/research/idea-log.md
+__pycache__/
+*.pyc

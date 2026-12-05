@@ -1,0 +1,85 @@
+{
+  "slug": "example-idea",
+  "title": "Example idea",
+  "persona": "",
+  "problem": "",
+  "as_of": "2026-01-01",
+  "pain": {
+    "items": [
+      {
+        "record_id": "",
+        "quote": "",
+        "verified": "scraped"
+      }
+    ]
+  },
+  "spend": {
+    "search_complete": false,
+    "items": [
+      {
+        "type": "paid_tool | job_post | consultant | template_sale | freelance_gig",
+        "record_id": "",
+        "price": null,
+        "url": "",
+        "quote": "",
+        "verified": "search_summary"
+      }
+    ]
+  },
+  "build_fit": {
+    "competitor_parses_files": null,
+    "requires_manual_reentry": null,
+    "parser_evidence": {
+      "url": "",
+      "quote": "",
+      "verified": "search_summary"
+    },
+    "steps": [
+      {
+        "step": "",
+        "essential": null,
+        "covered": null
+      }
+    ]
+  },
+  "paid_offer": {
+    "feature": null,
+    "buyer": null,
+    "why_not_chat": null,
+    "chat_is_enough": null
+  },
+  "incumbents": {
+    "search_complete": false,
+    "queries": [],
+    "items": [
+      {
+        "name": "",
+        "url": "",
+        "free": null,
+        "no_login": null,
+        "offers_paid_feature": null,
+        "verified": "search_summary",
+        "export_checked": false
+      }
+    ]
+  },
+  "communities": {
+    "search_complete": false,
+    "items": [
+      {
+        "name": "",
+        "url": "",
+        "quote": "",
+        "self_link_allowed": null,
+        "verified": "search_summary"
+      }
+    ]
+  },
+  "signals": {
+    "monthly_search_volume": null,
+    "cpc_usd": null,
+    "serp_weak_spots": null,
+    "marketplace_monthly_revenue_usd": null,
+    "source": null
+  }
+}

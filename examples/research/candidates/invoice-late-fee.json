@@ -1,0 +1,48 @@
+{
+ "slug": "invoice-late-fee",
+ "title": "Invoice late-fee calculator (invented example)",
+ "persona": "Freelancers",
+ "problem": "Working out late fees by hand",
+ "as_of": "2026-11-12",
+ "pain": {
+  "items": [
+   {
+    "record_id": "hn:1",
+    "quote": "I add up late fees on overdue invoices by hand every month",
+    "verified": "scraped"
+   },
+   {
+    "record_id": "hn:2",
+    "quote": "Working out late fees on overdue invoices takes me an hour",
+    "verified": "scraped"
+   },
+   {
+    "record_id": "hn:3",
+    "quote": "I never know how to compute interest on a late invoice",
+    "verified": "scraped"
+   }
+  ]
+ },
+ "paid_offer": {
+  "feature": "a PDF reminder letter",
+  "buyer": "freelancer",
+  "why_not_chat": "keeps a history per client",
+  "chat_is_enough": false
+ },
+ "incumbents": {
+  "search_complete": false,
+  "queries": [],
+  "items": [
+   {
+    "name": "ExampleFees",
+    "url": "https://example.com/fees",
+    "free": true,
+    "no_login": true,
+    "offers_paid_feature": true,
+    "verified": "page",
+    "export_checked": true
+   }
+  ]
+ },
+ "signals": {}
+}

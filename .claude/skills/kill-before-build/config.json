@@ -1,0 +1,26 @@
+{
+  "pain": {
+    "min_authors": 5,
+    "window_days": 90,
+    "min_queries": 3,
+    "min_sources": 2,
+    "min_reddit_queries": 2,
+    "min_on_topic_authors": 3
+  },
+  "spend": { "min_reviews": 5, "min_job_posts": 3 },
+  "build": { "min_step_coverage": 0.8 },
+  "incumbents": { "min_checked": 5 },
+  "communities": { "min_allowed": 2 },
+  "ad_test": { "budget_usd": null, "clicks_needed": 125 },
+  "fetch": {
+    "weekly_usd": 8.0,
+    "max_queries_per_source": 2,
+    "run_cap_usd": { "reddit": 0.15, "g2": 0.2, "capterra": 0.1, "upwork": 0.05, "etsy": 0.25, "fiverr": 0.1 }
+  },
+  "serp": {
+    "monthly_request_cap": 240,
+    "weak_results_needed": 3,
+    "volume_floor": 100,
+    "pass_share": 0.2
+  }
+}

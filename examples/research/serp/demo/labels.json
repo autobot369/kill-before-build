@@ -1,0 +1,42 @@
+{
+ "example keyword one": {
+  "weak_top5": [
+   1
+  ],
+  "free_tool_top10": false,
+  "ai_overview_completes": false,
+  "monthly_volume": null
+ },
+ "example keyword two": {
+  "weak_top5": [
+   1
+  ],
+  "free_tool_top10": true,
+  "ai_overview_completes": false,
+  "monthly_volume": null
+ },
+ "example keyword three": {
+  "weak_top5": [
+   1
+  ],
+  "free_tool_top10": false,
+  "ai_overview_completes": false,
+  "monthly_volume": null
+ },
+ "example keyword four": {
+  "weak_top5": [
+   1
+  ],
+  "free_tool_top10": true,
+  "ai_overview_completes": false,
+  "monthly_volume": null
+ },
+ "example keyword five": {
+  "weak_top5": [
+   1
+  ],
+  "free_tool_top10": false,
+  "ai_overview_completes": false,
+  "monthly_volume": null
+ }
+}
